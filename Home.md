@@ -22,3 +22,11 @@ The basics of the system is this:
 
 
 
+### Credits - The Cool People of the Internets
+
+Patrick W. Crawford - Released a series of Lynda Video that helped me learn the basic, find his website here [The Duck Cow](http://theduckcow.com/)
+
+Adrain RoseBrock - Unparalleled source in regards to OpenCV / Python. Seriously, this dude is a genius. [Py-ImageSearch](https://www.pyimagesearch.com/)
+
+
+
