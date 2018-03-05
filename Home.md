@@ -4,7 +4,7 @@
 
 ### This respository is for a basic object detection using [OpenCV](https://opencv.org/)
 
-I will do my best to describe the process, my success and limitations of using this code. Below is a diagram depicting the general overview of the system. 
+I will do my best to describe the process, successes and the limitations of using this code. Below is a diagram depicting the general overview of the system I made.
 
 
 ***
