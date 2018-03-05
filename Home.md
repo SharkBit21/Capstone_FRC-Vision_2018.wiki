@@ -1,5 +1,5 @@
 
-## Computer Vision for Robotics
+# Computer Vision for Robotics
 ***
 
 ### This respository is for a basic object detection using [OpenCV](https://opencv.org/)
