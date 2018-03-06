@@ -3,13 +3,34 @@
 
 ## Let's Begin
 
-Take a picture of the thing you are trying to see with a computer. Like this one below.
+The fist objectives are thus:
+
+1. Start a Video Stream
+2. Grab picture from stream
+3. Blur Image
+
 
 [[/images/Picture1.png|width=400px|height=300px]]
 
 ## Step 1: Get Picture / Blur Image
 
-Inside your program, you will first need to capture the image
+Import Numpy, CV2
+
+Create a basic while loop to start the process like this
+
+`import numpy`
+`import cv2`
+
+`vid_Stream = cv2.VideoCapture(0)`
+
+`while True:`
+
+  `cube_Picture = vid_stream.read()`
+  `cube_picture  = cv2.GaussianBlur(cube_picture, (5,5),0)`
+  `ch2 = cv2.waitKey(1)`
+    `if ch2 & 0xFF == ord('q'):`
+      `break`
+
 
 ### Capture
 `vid_Stream = cv2.VideoCapture(0)` 
