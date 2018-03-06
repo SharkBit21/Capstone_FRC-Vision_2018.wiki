@@ -1,0 +1,1 @@
+Is a foot made to rest in the Footer?
