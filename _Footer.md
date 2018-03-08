@@ -1,1 +1,1 @@
-Is a foot suppose to rest in the Footer?
+Does a foot rest in the Footer?
