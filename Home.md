@@ -1,6 +1,6 @@
 
 # Computer Vision for Robotics
-***
+
 
 ### This respository is for a basic object detection using [OpenCV](https://opencv.org/)
 
@@ -22,7 +22,7 @@ The basics of the system is this:
 
 
 
-### Credits - The Cool People of the Internets
+### Credits - Cool Peoples of the Internet
 
 _Patrick W. Crawford_ - Released a series of Lynda Video that helped me learn the basic, find his website here [The Duck Cow](http://theduckcow.com/)
 
