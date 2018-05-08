@@ -9,7 +9,7 @@ I will do my best to describe the process, successes and the limitations of this
 
 ***
 
-[[/images/Home/Dataflow.png|align=center]]
+[[/images/Home/Dataflow.png|align="center"]]
 
 ## The Low Down
 
