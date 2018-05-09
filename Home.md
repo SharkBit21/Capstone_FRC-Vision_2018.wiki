@@ -14,7 +14,7 @@ Features of this application are detailed in this wiki. I did my best to describ
 
 
 ## The Wiki topics are thus:
-_1.  Use a Raspberry-Pi, Camera and OpenCV to detect objects._
+1.  Use a Raspberry-Pi, Camera and OpenCV to detect objects.
 1.  Calculate the _Relative Distance_ to a detected object.
 1.  Create an I2C connection between an Arduino and Raspberry-Pi.
 1.  Stream process video to a computer.
