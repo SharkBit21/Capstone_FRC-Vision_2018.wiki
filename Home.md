@@ -2,7 +2,7 @@
 # Computer Vision for Robotics
 
 
-## This is a Object Detection Program written in Python using [OpenCV](https://opencv.org/)
+### This is a Object Detection Program written in Python using [OpenCV](https://opencv.org/)
 
 I will do my best to describe the process, successes and the limitations of this application. Below is a diagram depicting an overview and data-flow for the program.
 
@@ -18,11 +18,11 @@ Features of this application are detailed in this wiki. I did my best to describ
 
 ### The Wiki topics are thus:
 
-1. Use a Raspberry-Pi, Camera and OpenCV to detect objects.
-1. Calculate the _Relative Distance_ to a detected object.
-1. Create an I2C connection between an Arduino and Raspberry-Pi.
-1. Stream process video to a computer.*
-1. Describe other various useful concepts in regards to this project
+**1. Use a Raspberry-Pi, Camera and OpenCV to detect objects.**
+**1. Calculate the _Relative Distance_ to a detected object.**
+**1. Create an I2C connection between an Arduino and Raspberry-Pi.**
+**1. Stream process video to a computer.**
+**1. Describe other various useful concepts in regards to this project**
 
 
 
