@@ -13,9 +13,7 @@ I will do my best to describe the process, successes and the limitations of this
 Features of this application are detailed in this wiki. I did my best to describe both the concept and my implementation of that idea. Each section relates to a concept used in the project.
 
 
-### The Wiki topics are thus:
-
-Wiki Topics:
+**The Wiki topics are thus:**
 1.  Use a Raspberry-Pi, Camera and OpenCV to detect objects.
 1.  Calculate the _Relative Distance_ to a detected object.
 1.  Create an I2C connection between an Arduino and Raspberry-Pi.
